@@ -1,0 +1,76 @@
+/* Minimal Light: navigation stays within the original content column. */
+.ml-navigation {
+  --nav-accent: #043361;
+  --nav-text: #595959;
+  --nav-rule: #e5e5e5;
+  --nav-paper: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 2em;
+  padding-top: 4px;
+  background: var(--nav-paper);
+  box-shadow: inset 0 -1px var(--nav-rule);
+  font-weight: 500;
+}
+.ml-navigation a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  color: var(--nav-text);
+}
+.ml-navigation a:first-child { justify-content: flex-start; }
+.ml-navigation a:hover,
+.ml-navigation a:focus-visible,
+.ml-navigation a[aria-current] { color: var(--nav-accent); }
+.ml-navigation a[aria-current] { box-shadow: inset 0 -2px currentColor; }
+.ml-navigation a:hover:not([aria-current]) {
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.ml-navigation a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+@media screen {
+  html { scroll-padding-top: var(--ml-offset, 66px); }
+  .ml-navigation-slot { z-index: 2; }
+}
+@media screen and (min-width: 961px) {
+  .ml-navigation-slot {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    width: 960px;
+    height: 0;
+    margin: 0 auto;
+  }
+  .ml-navigation { width: 650px; margin-left: auto; }
+}
+@media screen and (max-width: 960px) {
+  .ml-navigation-slot { position: sticky; top: 0; margin: -8px 0 12px; }
+  .ml-navigation { justify-content: center; gap: 0 clamp(6px, 3.1vw, 28px); }
+  .ml-navigation a:first-child { justify-content: center; }
+}
+@media screen and (max-width: 369px) {
+  .ml-navigation { font-size: 15px; column-gap: 4px; }
+}
+@media screen and (max-height: 400px) and (max-width: 960px) {
+  .ml-navigation-slot { position: static; }
+  html { scroll-padding-top: 8px; }
+}
+@media (prefers-color-scheme: dark) {
+  .ml-navigation {
+    --nav-paper: #20212b;
+    --nav-accent: #3eb7f0;
+    --nav-text: #dadbdf;
+    --nav-rule: #414250;
+  }
+}
+@media (forced-colors: active) {
+  .ml-navigation a[aria-current] { text-decoration: underline; }
+}
+@media print { .ml-navigation-slot { display: none; } }

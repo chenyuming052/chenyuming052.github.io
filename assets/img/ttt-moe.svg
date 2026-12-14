@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img">
+<title>MoE-Enhanced-TTT · A conceptual view of feature routing and segmentation</title>
+<defs>
+<g id="slice"><ellipse cx="42" cy="39" rx="38" ry="32" fill="#a4b6c3"/><ellipse cx="42" cy="39" rx="34" ry="27" fill="#657d93"/>
+<path fill="#d8e3ee" d="M14 27Q32 10 50 24Q52 36 37 43Q8 54 14 27"/>
+<path d="M28 44C11 46 22 66 32 55Q24 50 28 44M56 43C71 42 65 67 54 55Q59 48 56 43" fill="#e5eef5"/><circle cx="42" cy="52" r="6" fill="#e4ebfa"/></g>
+</defs>
+<rect width="360" height="240" fill="#f7fafc"/>
+<g fill="none" stroke="#7991a6" stroke-width="3"><path d="M93 120H141M102 120C119 120 112 61 141 61M102 120C119 120 112 179 141 179M219 61C248 61 241 120 258 120M219 179C248 179 241 120 258 120M219 120H263"/></g>
+<g fill="#264360"><path d="m257 113 12 7-12 7z"/><rect x="9" y="80" width="84" height="80" rx="9"/><rect x="268" y="80" width="84" height="80" rx="9"/></g>
+<use href="#slice" x="9" y="81"/>
+<g transform="translate(268 81)">
+<path fill="#61c9bd" d="M14 27Q32 10 50 24Q52 36 37 43Q8 54 14 27"/>
+<path d="M28 44C11 46 22 66 32 55Q24 50 28 44M56 43C71 42 65 67 54 55Q59 48 56 43" fill="#ffc273"/>
+<circle cx="42" cy="52" r="6" fill="#caacf5"/></g>
+<g stroke-width="2">
+<rect x="132" y="42" width="96" height="38" rx="8" fill="#d6e9fa" stroke="#6e9ecb"/>
+<rect x="132" y="101" width="96" height="38" rx="8" fill="#d4f3eb" stroke="#49a392"/>
+<rect x="132" y="160" width="96" height="38" rx="8" fill="#ebe4fa" stroke="#a28dcc"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#264360">
+<text x="180" y="67">Expert</text><text x="180" y="126">Expert</text><text x="180" y="185">Expert</text>
+<text x="51" y="187">Image</text><text x="310" y="187">Mask</text>
+</g></svg>

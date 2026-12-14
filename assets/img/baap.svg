@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img">
+<title>BAAP · Comparing the same region across two time points</title>
+<defs>
+<linearGradient id="film" x2="0" y2="1"><stop stop-color="#243e58"/><stop offset="1" stop-color="#476985"/></linearGradient>
+<g id="xr">
+ <rect width="116" height="125" rx="10" fill="url(#film)"/>
+ <path d="M55 2H61V107H55Z" fill="#b1c7d9" opacity=".48"/>
+ <g id="l">
+  <path d="M51 38Q48 10 34 20Q9 45 11 100Q13 116 30 106L50 99Z" fill="#142d46" stroke="#c4d8de" stroke-width="2"/>
+  <path d="M51 26 20 12M50 36Q19 30 9 47M50 49Q20 42 6 61M50 62Q18 53 6 75M50 76Q21 64 7 86M48 89Q25 77 10 99" stroke="#dae5e9" stroke-opacity=".42" stroke-width="3.5" fill="none"/>
+ </g>
+ <use href="#l" transform="translate(116) scale(-1 1)"/>
+ <path d="M54 62Q87 63 85 97L55 105Z" fill="#8198ae"/>
+ <rect x="14" y="70" width="35" height="34" rx="2" fill="#5bdac1" fill-opacity=".14" stroke="#65ebc5" stroke-width="2.8"/>
+</g>
+</defs>
+<rect width="360" height="240" fill="#f7fafc"/>
+<use href="#xr" x="20" y="54"/><use href="#xr" x="224" y="54"/>
+<path fill="#cae6e8" opacity=".82" d="M41 145q5-15 16-5t-7 10Z M245 143q12-28 21-2q-3 12-21 7Z"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+<path d="M152 104H207l-11-11m11 11-11 11" stroke="#335d89"/>
+<path d="M208 132H153l11-11m-11 11 11 11" stroke="#008b83"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="20" fill="#264360" text-anchor="middle"><text x="78" y="207">Prior</text><text x="282" y="207">Current</text></g>
+</svg>
