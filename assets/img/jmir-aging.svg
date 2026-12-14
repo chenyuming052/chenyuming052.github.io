@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img">
+<title>Review of personalization in digital health systems</title>
+<rect width="360" height="240" fill="#f7fafc"/>
+<g stroke="#7395b3" stroke-width="3">
+  <rect x="34" y="78" width="86" height="110" rx="7" fill="#d4e6f6"/>
+  <rect x="45" y="67" width="86" height="110" rx="7" fill="#e6f1fa"/>
+  <rect x="56" y="56" width="86" height="110" rx="7" fill="white"/>
+</g>
+<g stroke-linecap="round" fill="none">
+  <path d="M71 75h38" stroke="#315a80" stroke-width="7"/>
+  <path d="M71 92h54M71 105h54M71 118h54M71 131h54M71 144h22" stroke="#9cb6cd" stroke-width="5"/>
+  <path d="M149 163l26 26" stroke="#264360" stroke-width="13"/>
+  <circle cx="130" cy="144" r="31" fill="#d4f3eb" stroke="#264360" stroke-width="7"/>
+  <path d="M116 144l10 10 18-21" stroke="#008b83" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M172 124h42" stroke="#7991a6" stroke-width="4" stroke-dasharray="3 10"/>
+</g>
+<rect x="224" y="43" width="96" height="159" rx="16" fill="#264360"/>
+<rect x="231" y="51" width="82" height="136" rx="10" fill="white"/>
+<path d="M272 116C219 82 259 61 272 80C285 61 325 82 272 116Z" fill="#49b8a9"/>
+<path d="M250 92h14l5-9 7 18 5-9h13" stroke="white" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<path d="M244 136h56M244 160h56" stroke="#a9c3d8" stroke-linecap="round" stroke-width="5"/>
+<circle cx="259" cy="136" r="8" fill="#335d89"/><circle cx="285" cy="160" r="8" fill="#008b83"/>
+<path d="M261 194h22" stroke="#d4e6f6" stroke-width="4" stroke-linecap="round"/>
+</svg>
