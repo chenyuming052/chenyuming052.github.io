@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img">
+<title>SurgCast · Forecasting a change in surgical activity</title>
+<rect width="360" height="240" fill="#f7fafc"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+  <rect x="19" y="56" width="133" height="110" rx="12" fill="#264360"/>
+  <path d="M31 140Q54 104 88 125T140 113V153H31Z" fill="#648aa6"/>
+  <path d="M47 80l38 33m44-37-25 27" stroke="#d4e6f6" stroke-width="11"/>
+  <path d="M85 113l4 13m-4-13 13 2m6-12-10 1m10-1 1 10" stroke="#64e2cc" stroke-width="5" fill="none"/>
+  <g fill="none" stroke="#91adc4" stroke-width="3">
+    <circle cx="269" cy="108" r="59"/>
+    <circle cx="269" cy="108" r="34" stroke-dasharray="4 7"/>
+    <path d="M199 108h140m-70-70v140"/>
+  </g>
+  <path d="M269 108h58a58 58 0 0 0-20-44Z" fill="#9fe1d6" opacity=".7"/>
+  <path d="M269 108l38-44m-18 3 18-3-1 18" stroke="#008b83" stroke-width="7" fill="none"/>
+  <circle cx="269" cy="108" r="7" fill="#264360"/>
+  <path d="M165 111h24m-9-9 9 9-9 9" stroke="#315a80" stroke-width="5" fill="none"/>
+  <path d="M26 202h138" stroke="#315a80" stroke-width="7"/>
+  <path d="M165 202h63v-18h104" fill="none" stroke="#008b83" stroke-width="6" stroke-dasharray="9 10"/>
+  <circle cx="164" cy="202" r="9" fill="#315a80"/>
+  <circle cx="228" cy="184" r="8" stroke="#008b83" stroke-width="5" fill="white"/>
+</g>
+</svg>
